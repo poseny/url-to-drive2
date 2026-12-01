@@ -1,5 +1,5 @@
 # .github/workflows/upload-url-to-drive.yml
-name: ה זמני זמני ורדת דפים מלאים הכוללת טעינת כל הסרטונים (MHTML → ZIP → Google Drive)
+name: הורדת זמני זמני דפים מלאים הכוללת טעינת כל הסרטונים (MHTML → ZIP → Google Drive)
 
 # מוריד דף אינטרנט אחרי שטען את כל הסרטונים על ידי גלילה עד הסוף,
 # ומעלה אותו ל-Google Drive כקובץ MHTML דחוס ל-ZIP.
@@ -33,7 +33,7 @@ jobs:
         run: |
           sudo dpkg --configure -a || true
           sudo apt-get update
-          sudo apt-get install -y --fix-broken rclone chromium-browser zip curl msmtp msmtp-mta
+          sudo apt-get install -y --fix-broken rclone zip curl msmtp msmtp-mta
           echo "✅ Dependencies installed"
 
       # --------------------------------------------------------------
